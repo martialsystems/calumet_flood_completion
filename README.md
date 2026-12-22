@@ -61,4 +61,4 @@ Do not use stock `/usr/bin/python3 -m pytest`. Empty WBD features stop (`fetch_w
 
 Research index: https://gist.github.com/martialsystems/66b896b0a4a0b8cba2b478aef64312f3
 
-MIT. Martial Systems LLC.
+MIT + NO CLAUDE License (MITNC-1.0). Martial Systems LLC.
